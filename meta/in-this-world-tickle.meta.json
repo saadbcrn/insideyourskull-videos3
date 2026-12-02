@@ -1,0 +1,30 @@
+{
+ "id": "in-this-world-tickle",
+ "title": "Why You Can't Tickle Yourself",
+ "caption": {
+  "youtube": "In this world, nobody can tickle themselves. Here's the brain science of why. #brain #neuroscience #psychology #facts #animation #story #shorts",
+  "tiktok": "In this world, nobody can tickle themselves. #brain #neuroscience #psychology #facts #animation #story #fyp",
+  "instagram": "In this world, nobody can tickle themselves. #brain #neuroscience #psychology #facts #animation #story #reels"
+ },
+ "end_question": "Can you tickle yourself, yes or no?",
+ "duration": 67.97,
+ "fact": "The cerebellum predicts the sensations you produce yourself and turns them down; with a delay of a few hundred milliseconds, the tickle comes back.",
+ "fact_source": "Blakemore, Wolpert & Frith (1998), Nature Neuroscience",
+ "voice": "kokoro:am_michael",
+ "voice_fallback_reason": "elevenlabs http 401",
+ "qa": {
+  "duration": 67.97,
+  "lufs": -14.0,
+  "caption_events": 111,
+  "speech_wps": 2.95,
+  "cuts": 43,
+  "cut_min_max": [
+   0.63,
+   2.93
+  ],
+  "errors": [],
+  "warnings": [],
+  "render_s_per_frame": 1.51,
+  "render_total_min": 51.3
+ }
+}
