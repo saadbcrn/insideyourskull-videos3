@@ -1,0 +1,24 @@
+{
+ "id": "rubber-hand",
+ "title": "He Felt a Plastic Hand Get Stabbed",
+ "caption": {
+  "youtube": "In this experiment, a rubber hand became part of someone's body in minutes. The rubber hand illusion was first described by Botvinick & Cohen (Nature, 1998), and premotor cortex activity tracks the feeling of ownership (Ehrsson, Spence & Passingham, Science, 2004). AI-generated animation. #brain #neuroscience #psychology",
+  "tiktok": "A rubber hand can start to feel like yours (Nature, 1998). Your body is the brain's best guess. AI-generated animation #brain #psychology #neuroscience #fyp",
+  "instagram": "Stroke a hidden hand and a rubber hand in sync, and many people start to feel the rubber one is theirs (Botvinick & Cohen, Nature, 1998). Premotor cortex activity tracks that feeling (Ehrsson et al., Science, 2004). AI-generated animation. #brain #neuroscience #psychology"
+ },
+ "end_question": "Would you flinch if it was your hand?",
+ "fact": "Stroking a hidden real hand and a visible rubber hand at the same time can make people feel the rubber hand is their own (rubber hand illusion); premotor cortex activity tracks the feeling of ownership, and threatening the rubber hand triggers a skin-conductance response.",
+ "fact_source": "Botvinick & Cohen (1998), Nature 391:756; Ehrsson, Spence & Passingham (2004), Science 305:875-877; Armel & Ramachandran (2003), Proc R Soc B 270:1499-1506",
+ "voice": {
+  "provider": "voicestudio",
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign-4bit",
+  "seed": 13
+ },
+ "qa": {
+  "mode": "final",
+  "duration": 56.03,
+  "words": 146,
+  "words_per_s": 2.62,
+  "captions": 57
+ }
+}
