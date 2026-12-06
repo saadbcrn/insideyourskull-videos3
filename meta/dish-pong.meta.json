@@ -1,0 +1,25 @@
+{
+ "id": "dish-pong",
+ "title": "Brain Cells in a Dish Learned Pong",
+ "caption": {
+  "youtube": "Human neurons in a dish learned to play Pong in about five minutes (Kagan et al., Neuron, 2022). In November 2026 a lab reported a humanoid robot, Iris, that uses living human neurons; there is no peer-reviewed paper on Iris yet, and the word \"sentient\" in the 2022 study is disputed. AI-generated animation. #brain #neuroscience #science #shorts",
+  "tiktok": "Human brain cells in a dish learned Pong in 5 minutes (Neuron, 2022). Now a robot reportedly uses living neurons too. AI-generated animation #brain #neuroscience #fyp",
+  "instagram": "In vitro neurons learned to play Pong within minutes (Kagan et al., Neuron, 2022); calling it \"sentient\" is disputed. A lab also reported a humanoid robot, Iris, using living human neurons (no peer-reviewed paper yet). AI-generated animation. #brain #neuroscience #science"
+ },
+ "end_question": "Would you trust a robot with living neurons inside?",
+ "fact": "In 2022, about hundreds of thousands of cultured human and mouse neurons on a multi-electrode chip showed apparent learning of Pong within five minutes of gameplay, driven by predictable vs unpredictable electrical feedback. The paper's \"sentience\" wording is disputed; the 2026 Iris robot demo has no peer-reviewed paper yet.",
+ "fact_source": "Kagan BJ et al. (2022), Neuron 110(23):3952-3969, doi 10.1016/j.neuron.2022.09.001; critique: Milford, Shaw & Starke (2023), Sci Eng Ethics 29:38; Iris/OpenMind: The Gadgeteer 2026-11-15, The Scientist (no paper)",
+ "voice": {
+  "provider": "voicestudio",
+  "model": "OmniVoice",
+  "profile": "Ricksclipsvoice 491155d0",
+  "seed": 13
+ },
+ "qa": {
+  "mode": "final",
+  "duration": 46.93,
+  "words": 176,
+  "words_per_s": 3.77,
+  "captions": 67
+ }
+}
