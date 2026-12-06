@@ -1,0 +1,25 @@
+{
+ "id": "four-things",
+ "title": "4 Things That Really Speed Up Your Brain (Not 10x)",
+ "caption": {
+  "youtube": "Nothing makes your brain ten times faster, but four things measurably help: 40 s of green-roof views reduced attention errors (Lee et al., J Environ Psychol, 2015); 10 min of very light exercise boosted hippocampal memory function (Suwabe et al., PNAS, 2018); 17-19 h awake impaired performance like 0.05% blood alcohol (Williamson & Feyer, Occup Environ Med, 2000); a 26-min nap in NASA pilots was linked to up to 54% more alertness and 34% better performance (Rosekind et al., 1995). Small studies. AI-generated animation. #brain #neuroscience #science #shorts",
+  "tiktok": "No, nothing makes your brain 10x faster. But 4 things really help: green views, light exercise, sleep, a NASA nap. AI-generated animation #brain #neuroscience #fyp",
+  "instagram": "Nothing makes your brain ten times faster, but four things help: 40 s of green views (2015), 10 min of light exercise (PNAS 2018), enough sleep (17-19 h awake ~ 0.05% BAC, 2000), a 26-min nap (NASA pilots, 1995). Small studies. AI-generated animation. #brain #neuroscience #science"
+ },
+ "end_question": "Which one will you try first?",
+ "fact": "Rosekind et al. 1995: NASA study of long-haul pilots; the rest group slept ~26 min in-flight and showed up to 54% better physiological alertness and 34% better performance than the no-rest group. Also: Lee 2015 (150 students, 40 s green-roof view, fewer omission errors); Suwabe 2018 (10 min very light exercise, better pattern separation, hippocampal fMRI); Williamson & Feyer 2000 (17-19 h awake ~ BAC 0.05%). No study shows a 10x speed-up.",
+ "fact_source": "Rosekind MR et al. (1995) J Sleep Res 4(S2):62-66 / NASA Tech Memo 108839; Lee KE et al. (2015) J Environ Psychol 42:182-189; Suwabe K et al. (2018) PNAS 115(41):10487-10492; Williamson AM, Feyer AM (2000) Occup Environ Med 57:649-655",
+ "voice": {
+  "provider": "voicestudio",
+  "model": "OmniVoice",
+  "profile": "Ricksclipsvoice 491155d0",
+  "seed": 13
+ },
+ "qa": {
+  "mode": "final",
+  "duration": 45.13,
+  "words": 150,
+  "words_per_s": 3.34,
+  "captions": 57
+ }
+}
