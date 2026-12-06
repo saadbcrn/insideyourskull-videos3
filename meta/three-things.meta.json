@@ -1,0 +1,25 @@
+{
+ "id": "three-things",
+ "title": "3 Things That Physically Change Your Brain",
+ "caption": {
+  "youtube": "Three everyday things that change brain structure: sleep (the space between brain cells widens ~60% in sleeping mice, Xie et al., Science 2013), a year of aerobic walking (hippocampus +2% in older adults, Erickson et al., PNAS 2011), and learning London's streets (posterior hippocampal gray matter grew in cab-driver trainees who qualified, Woollett & Maguire, Current Biology 2011). More gray matter does not prove a better brain. AI-generated animation. #brain #neuroscience #science #shorts",
+  "tiktok": "3 things that physically change your brain: sleep, walking, learning a city. The third one: London cab trainees grew their hippocampus (Current Biology, 2011). AI-generated animation #brain #neuroscience #fyp",
+  "instagram": "Sleep widens the space between brain cells in mice (Science 2013). A year of walking grew older adults' hippocampus by ~2% (PNAS 2011). London cab trainees who qualified grew posterior hippocampal gray matter (Current Biology 2011). AI-generated animation. #brain #neuroscience #science"
+ },
+ "end_question": "Which of the three will you try first?",
+ "fact": "Woollett & Maguire 2011: 79 London taxi trainees scanned before and after ~3-4 years of training; the 39 who qualified showed increased gray-matter volume in the posterior hippocampus versus those who failed and controls. Also: Xie 2013 (interstitial space ~60% larger in sleeping/anesthetized mice); Erickson 2011 (120 older adults, 1 year aerobic exercise, anterior hippocampus +2%).",
+ "fact_source": "Woollett K, Maguire EA (2011) Curr Biol 21(24):2109-2114; Xie L et al. (2013) Science 342:373-377; Erickson KI et al. (2011) PNAS 108(7):3017-3022",
+ "voice": {
+  "provider": "voicestudio",
+  "model": "OmniVoice",
+  "profile": "Ricksclipsvoice 491155d0",
+  "seed": 13
+ },
+ "qa": {
+  "mode": "final",
+  "duration": 49.0,
+  "words": 163,
+  "words_per_s": 3.36,
+  "captions": 56
+ }
+}
