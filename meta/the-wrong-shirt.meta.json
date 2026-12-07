@@ -1,0 +1,19 @@
+{
+ "id": "the-wrong-shirt",
+ "title": "She Smelled Parkinson's Years Before Anyone Knew",
+ "caption": {
+  "youtube": "Joy Milne noticed a new musky smell on her husband years before he was diagnosed with Parkinson's. Smell or sebum testing is not an established clinical test, and this is not medical advice. AI-generated. #neuroscience #parkinsons #science #brain #shorts",
+  "tiktok": "Joy Milne noticed a new musky smell on her husband years before he was diagnosed with Parkinson's. Smell or sebum testing is not an established clinical test, and this is not medical advice. AI-generated. #neuroscience #parkinsons #science #brain #shorts",
+  "instagram": "Joy Milne noticed a new musky smell on her husband years before he was diagnosed with Parkinson's. Smell or sebum testing is not an established clinical test, and this is not medical advice. AI-generated. #neuroscience #parkinsons #science #brain #shorts"
+ },
+ "end_question": "Has someone in your life ever noticed something about you before you did?",
+ "fact": "Parkinson's changes the volatile compounds in sebum; Joy Milne could smell the difference.",
+ "fact_source": "Trivedi et al., ACS Central Science, 2019, doi:10.1021/acscentsci.8b00879",
+ "voice": "VoiceStudio OmniVoice (non-commercial license)",
+ "qa": {
+  "duration": 60.87,
+  "LUFS": -14.0,
+  "words_per_s": 3.84,
+  "shots": 21
+ }
+}
