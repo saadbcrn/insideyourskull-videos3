@@ -1,0 +1,19 @@
+{
+ "id": "the-fake-surgery-v4",
+ "title": "This Surgeon Cuts A Knee And Fixes Nothing",
+ "caption": {
+  "youtube": "In 2002, 180 people with knee arthritis were randomly given real keyhole surgery or a fake one. Two years later, the real surgery had not won. (Moseley et al., NEJM, 2002.) AI-generated animation and voice. Not medical advice. #science #psychology #placebo #brain #shorts",
+  "tiktok": "This surgeon cuts into a knee and fixes nothing. AI-generated. Not medical advice. #science #placebo #brain #shorts",
+  "instagram": "This surgeon cuts into a knee and fixes nothing. AI-generated. Not medical advice. #science #placebo #brain #shorts"
+ },
+ "end_question": "Would you want to know if your surgery was fake?",
+ "fact": "Arthroscopic surgery for knee osteoarthritis was no better than a placebo procedure over two years.",
+ "fact_source": "Moseley et al., New England Journal of Medicine 2002;347:81-88",
+ "voice": "voicestudio:omnivoice:Ricksclipsvoice 491155d0 seed13 one-take",
+ "qa": {
+  "duration": 67.07,
+  "LUFS": -14.0,
+  "words/s": 3.6,
+  "shots": 21
+ }
+}
