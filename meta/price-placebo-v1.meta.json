@@ -1,0 +1,14 @@
+{
+ "id": "price-placebo-v1",
+ "title": "The pill that works because it costs more",
+ "fact": "Waber, Shiv, Carmon & Ariely, JAMA 299(9):1016-1017 (2008): 82 volunteers, electric shocks to the wrist; identical placebo at $2.50 vs $0.10; 85% vs 61% reported relief.",
+ "fact_source": "https://news.mit.edu/2008/rd-ariely-tt0319 ; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2364808/",
+ "note": "The clinic story is fictional. The study did not measure brain activity. v1 draft, known defects: lab shots washed out, cup labels over faces in shots 22-23.",
+ "caption": {
+  "youtube": "The same fake pill. A bigger number.",
+  "tiktok": "The same fake pill. A bigger number. (fictional clinic story, real 2008 study)",
+  "instagram": "The same fake pill. A bigger number. (fictional clinic story, real 2008 study)"
+ },
+ "end_question": "Would you feel better with the expensive one?",
+ "ai_generated": true
+}
